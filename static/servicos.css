@@ -1,17 +1,229 @@
+:root {
+    --azul-marinho: #0B132B;
+    --azul-cobalto: #2563EB;
+    --azul-celeste: #38BDF8;
+    --texto-principal: #F8FAFC;
+    --texto-secundario: #CBD5E1;
+    --card-fundo: rgba(15, 23, 42, 0.72);
+    --card-borda: rgba(56, 189, 248, 0.22);
+}
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+body.body-servicos {
+    font-family: 'Inter', sans-serif;
+    color: var(--texto-principal);
+    background-color: var(--azul-marinho);
+    background-image:
+        linear-gradient(180deg, rgba(11, 19, 43, 0.80) 0%, rgba(11, 19, 43, 0.94) 100%),
+        url("/static/img/fundo-servicos.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Cabeçalho e Navegação */
+header {
+    width: 100%;
+    padding: 20px 32px;
+    background: rgba(11, 19, 43, 0.75);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(56, 189, 248, 0.14);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
 
 nav {
-    text-align: center;
+    max-width: 1120px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    flex-wrap: wrap;
 }
 
-img {
-    display: flex;
-    max-width: 4%;
-    margin: 5px left;
+nav a {
+    color: var(--texto-secundario);
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    letter-spacing: 0.4px;
+    transition: color 0.25s ease;
+    position: relative;
 }
-.body-index {
-    background-image: url('../static/img/fundo\ serviços.jpeg');
-}.
+
+nav a:hover,
+nav a.ativo {
+    color: var(--azul-celeste);
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--azul-cobalto), var(--azul-celeste));
+    transition: width 0.25s ease;
+}
+
+nav a:hover::after,
+nav a.ativo::after {
+    width: 100%;
+}
+
+/* Conteúdo Principal */
+main.servicos-main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 64px 24px 72px;
+}
+
+.servicos-container {
+    max-width: 1040px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 36px;
+}
+
+.cabecalho-pagina {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 880px;
+}
+
+.nome-empresa {
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+    color: var(--azul-celeste);
+    padding: 8px 20px;
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    border-radius: 999px;
+    background: rgba(37, 99, 235, 0.12);
+    margin-bottom: 24px;
+}
+
+.cabecalho-pagina h1 {
+    font-size: clamp(1.75rem, 3.4vw, 2.6rem);
+    font-weight: 800;
+    line-height: 1.24;
+    letter-spacing: -0.4px;
+    background: linear-gradient(135deg, #FFFFFF 45%, var(--azul-celeste) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Bloco de Texto Corrido */
+.bloco-descricao {
+    width: 100%;
+    background: var(--card-fundo);
+    border: 1px solid var(--card-borda);
+    border-left: 3px solid var(--azul-cobalto);
+    border-radius: 14px;
+    padding: 36px 42px;
+    backdrop-filter: blur(8px);
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.bloco-descricao:hover {
+    border-color: rgba(56, 189, 248, 0.45);
+    border-left-color: var(--azul-celeste);
+    box-shadow: 0 12px 32px rgba(37, 99, 235, 0.16);
+}
+
+.bloco-descricao p {
+    font-size: 1.05rem;
+    line-height: 1.85;
+    color: var(--texto-secundario);
+    text-align: left;
+}
+
+/* Cards de Pilares */
+.destaques {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    width: 100%;
+}
+
+.card {
+    background: var(--card-fundo);
+    border: 1px solid var(--card-borda);
+    border-radius: 14px;
+    padding: 32px 24px;
+    text-align: center;
+    backdrop-filter: blur(8px);
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    border-color: var(--azul-celeste);
+    box-shadow: 0 12px 32px rgba(37, 99, 235, 0.2);
+}
+
+.card h2 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    color: var(--azul-celeste);
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 0.96rem;
+    line-height: 1.55;
+    color: var(--texto-secundario);
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 24px 16px;
+    font-size: 0.88rem;
+    color: var(--texto-secundario);
+    background: rgba(11, 19, 43, 0.85);
+    border-top: 1px solid rgba(56, 189, 248, 0.12);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    nav {
+        gap: 18px;
+    }
+
+    main.servicos-main {
+        padding: 44px 18px 52px;
+    }
+
+    .bloco-descricao {
+        padding: 26px 22px;
+    }
+
+    .bloco-descricao p {
+        font-size: 0.98rem;
+        line-height: 1.72;
+    }
+
+    .destaques {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+}

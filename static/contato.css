@@ -1,21 +1,269 @@
+:root {
+    --azul-marinho: #0B132B;
+    --azul-cobalto: #2563EB;
+    --azul-celeste: #38BDF8;
+    --texto-principal: #F8FAFC;
+    --texto-secundario: #CBD5E1;
+    --card-fundo: rgba(15, 23, 42, 0.72);
+    --card-borda: rgba(56, 189, 248, 0.22);
+}
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
 
+body.body-contato {
+    font-family: 'Inter', sans-serif;
+    color: var(--texto-principal);
+    background-color: var(--azul-marinho);
+    background-image:
+        linear-gradient(180deg, rgba(11, 19, 43, 0.82) 0%, rgba(11, 19, 43, 0.94) 100%),
+        url("/static/img/fundo-contato.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Cabeçalho e Navegação */
+header {
+    width: 100%;
+    padding: 20px 32px;
+    background: rgba(11, 19, 43, 0.75);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(56, 189, 248, 0.14);
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 nav {
-    text-align: center;
-    
-}
-
-img {
+    max-width: 1120px;
+    margin: 0 auto;
     display: flex;
-    max-width: 4%;
-    margin: 5px left
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    flex-wrap: wrap;
 }
 
-.body-contato {
-    background-image: url('../static/img/bg-contatos.png');
+nav a {
+    color: var(--texto-secundario);
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    letter-spacing: 0.4px;
+    transition: color 0.25s ease;
+    position: relative;
+}
+
+nav a:hover,
+nav a.ativo {
+    color: var(--azul-celeste);
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--azul-cobalto), var(--azul-celeste));
+    transition: width 0.25s ease;
+}
+
+nav a:hover::after,
+nav a.ativo::after {
+    width: 100%;
+}
+
+/* Conteúdo Principal */
+main.contato-main {
+    flex: 1;
+    padding: 64px 24px 80px;
+    display: flex;
+    align-items: center;
+}
+
+.contato-container {
+    max-width: 1120px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+}
+
+/* Cabeçalho da Página */
+.cabecalho-pagina {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.nome-empresa {
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+    color: var(--azul-celeste);
+    padding: 8px 20px;
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    border-radius: 999px;
+    background: rgba(37, 99, 235, 0.12);
+    margin-bottom: 14px;
+}
+
+.sub-marca {
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    color: var(--texto-secundario);
+    margin-bottom: 18px;
+}
+
+.cabecalho-pagina h1 {
+    font-size: clamp(2rem, 4.2vw, 3.1rem);
+    font-weight: 800;
+    line-height: 1.18;
+    letter-spacing: -0.5px;
+    margin-bottom: 16px;
+    background: linear-gradient(135deg, #FFFFFF 45%, var(--azul-celeste) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.subtitulo {
+    font-size: clamp(1rem, 1.7vw, 1.12rem);
+    line-height: 1.68;
+    color: var(--texto-secundario);
+    max-width: 760px;
+}
+
+/* Canais de Atendimento */
+.secao-canais {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.cabecalho-secao {
+    text-align: center;
+}
+
+.cabecalho-secao h2 {
+    font-size: clamp(1.4rem, 2.6vw, 1.9rem);
+    font-weight: 800;
+    letter-spacing: 0.6px;
+    color: var(--texto-principal);
+    margin-bottom: 8px;
+}
+
+.cabecalho-secao p {
+    font-size: 1rem;
+    color: var(--texto-secundario);
+}
+
+.grid-contatos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+}
+
+.card-contato {
+    text-decoration: none;
+    background: var(--card-fundo);
+    border: 1px solid var(--card-borda);
+    border-top: 3px solid var(--azul-cobalto);
+    border-radius: 14px;
+    padding: 28px 26px;
+    backdrop-filter: blur(8px);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-contato:hover {
+    transform: translateY(-4px);
+    border-color: rgba(56, 189, 248, 0.5);
+    border-top-color: var(--azul-celeste);
+    box-shadow: 0 14px 34px rgba(37, 99, 235, 0.22);
+}
+
+.contato-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.contato-numero {
+    font-size: 0.95rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: var(--azul-celeste);
+}
+
+.contato-tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    color: var(--azul-celeste);
+    background: rgba(37, 99, 235, 0.16);
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    padding: 4px 12px;
+    border-radius: 999px;
+}
+
+.card-contato h3 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--texto-principal);
+    margin-bottom: 10px;
+}
+
+.contato-valor {
+    margin-top: auto;
+    padding-top: 14px;
+    border-top: 1px solid rgba(56, 189, 248, 0.14);
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--azul-celeste);
+    word-break: break-word;
+    transition: color 0.25s ease;
+}
+
+.card-contato:hover .contato-valor {
+    color: #FFFFFF;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 24px 16px;
+    font-size: 0.88rem;
+    color: var(--texto-secundario);
+    background: rgba(11, 19, 43, 0.85);
+    border-top: 1px solid rgba(56, 189, 248, 0.12);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    nav {
+        gap: 18px;
+    }
+
+    main.contato-main {
+        padding: 44px 18px 56px;
+    }
+
+    .grid-contatos {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
 }

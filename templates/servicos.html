@@ -1,29 +1,60 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vértice Code </title>
-    <link rel="stylesheet" href="../static/index.css">
+    <title>Serviços | Vértice Code</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/servicos.css">
 </head>
-<body class="body-index">
-    <nav>
-        <a href="/">Home</a>
-        <a href="/sobre">Sobre</a>
-        <a href="/servicos">Serviços</a>
-        <a href="/portfolio">Portfolio</a>
-        <a href="/equipe">Equipe</a>
-        <a href="/contato">Contato</a>
-    </nav>
-</header>
-    <div>
-        <h1>Na Vértice Code, desenvolvemos tecnologia de ponta com foco em performance, segurança e código limpo.</h1>
-        <h2>Na Vértice Code, desenvolvemos soluções digitais sob medida para acelerar e escalar a operação do seu negócio. Nossa atuação abrange desde a criação de sistemas web robustos, plataformas SaaS e aplicativos mobile para Android e iOS, até o desenvolvimento de APIs e integrações seguras que automatizam processos e conectam ferramentas. Além da construção do software, estruturamos ambientes em nuvem de alta disponibilidade e oferecemos suporte e evolução contínua, garantindo que sua tecnologia cresça com segurança e máxima performance.</h2>
-        <img src="../static/img/" alt="foto de fundo servicos"
-    </div>
-    <footer>
-        <p>&copy; {{ anoAtual }} - todos os direitos reservados</p>
-    </footer>
+<body class="body-servicos">
+    <header>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/sobre">Sobre</a>
+            <a href="/servicos" class="ativo">Serviços</a>
+            <a href="/portfolio">Portfólio</a>
+            <a href="/equipe">Equipe</a>
+            <a href="/contato">Contato</a>
+        </nav>
+    </header>
 
+    <main class="servicos-main">
+        <div class="servicos-container">
+            <div class="cabecalho-pagina">
+                <span class="nome-empresa">VÉRTICE CODE</span>
+                <h1>Na Vértice Code, desenvolvemos tecnologia de ponta com foco em performance, segurança e código limpo.</h1>
+            </div>
+
+            <section class="bloco-descricao">
+                <p>
+                    Na Vértice Code, desenvolvemos soluções digitais sob medida para acelerar e escalar a operação do seu negócio. Nossa atuação abrange desde a criação de sistemas web robustos, plataformas SaaS e aplicativos mobile para Android e iOS, até o desenvolvimento de APIs e integrações seguras que automatizam processos e conectam ferramentas. Além da construção do software, estruturamos ambientes em nuvem de alta disponibilidade e oferecemos suporte e evolução contínua, garantindo que sua tecnologia cresça com segurança e máxima performance.
+                </p>
+            </section>
+
+            <section class="destaques">
+                <article class="card">
+                    <h2>Performance</h2>
+                    <p>Máxima eficiência em cada entrega.</p>
+                </article>
+
+                <article class="card">
+                    <h2>Segurança</h2>
+                    <p>Seus dados sempre protegidos.</p>
+                </article>
+
+                <article class="card">
+                    <h2>Código Limpo</h2>
+                    <p>Soluções bem estruturadas.</p>
+                </article>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; {{ anoAtual }} Vértice Code - Todos os direitos reservados.</p>
+    </footer>
 </body>
 </html>

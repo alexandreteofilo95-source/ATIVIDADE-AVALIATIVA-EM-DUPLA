@@ -1,20 +1,134 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PROJETOS</title>
-    <link rel="stylesheet" href="../static/portfolio.css">
+    <title>Portfólio | Vértice Code</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/portfolio.css">
 </head>
 <body class="body-portfolio">
-    <nav>
-        <a href="/">Home</a>
-        <a href="/sobre">Sobre</a>
-        <a href="/servicos">Serviços</a>
-        <a href="/portfolio">Portfolio</a>
-        <a href="/equipe">Equipe</a>
-        <a href="/contato">Contato</a>
-    </nav>
-    <img src="../static/img/Logo.png" alt="logo">
+    <header>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/sobre">Sobre</a>
+            <a href="/servicos">Serviços</a>
+            <a href="/portfolio" class="ativo">Portfólio</a>
+            <a href="/equipe">Equipe</a>
+            <a href="/contato">Contato</a>
+        </nav>
+    </header>
+
+    <main class="portfolio-main">
+        <div class="portfolio-container">
+            <section class="cabecalho-pagina">
+                <span class="nome-empresa">VÉRTICE CODE</span>
+                <p class="sub-marca">SOFTWARE HOUSE &amp; SYSTEM ARCHITECTURE</p>
+                <h1>PORTFÓLIO DE PROJETOS</h1>
+                <p class="subtitulo">
+                    Sistemas desenvolvidos com alta escalabilidade, segurança e arquitetura de microsserviços.
+                </p>
+            </section>
+
+            <section class="bloco-tecnologias">
+                <h2>Tecnologias utilizadas:</h2>
+                <div class="lista-tecnologias">
+                    <span class="tech-tag">React / Next.js</span>
+                    <span class="tech-tag">Node.js &amp; Go</span>
+                    <span class="tech-tag">Python / FastAPI</span>
+                    <span class="tech-tag">Kubernetes &amp; AWS</span>
+                    <span class="tech-tag">PostgreSQL &amp; Redis</span>
+                </div>
+            </section>
+
+            <section class="secao-projetos">
+                <div class="cabecalho-secao">
+                    <h2>PROJETOS EM DESTAQUE</h2>
+                    <p>Soluções corporativas e plataformas sob medida.</p>
+                </div>
+
+                <div class="grid-projetos">
+                    <article class="card-projeto">
+                        <div class="projeto-topo">
+                            <span class="projeto-numero">01</span>
+                            <span class="status status-concluido">CONCLUÍDO</span>
+                        </div>
+                        <span class="projeto-categoria">ENTERPRISE / CLOUD</span>
+                        <h3>OmniChannel ERP Enterprise</h3>
+                        <p class="projeto-descricao">
+                            Gestão integrada de estoque, finanças e NFe em tempo real.
+                        </p>
+                        <div class="projeto-stack">
+                            <span>Stack:</span> Node.js &bull; PostgreSQL
+                        </div>
+                    </article>
+
+                    <article class="card-projeto">
+                        <div class="projeto-topo">
+                            <span class="projeto-numero">02</span>
+                            <span class="status status-operacao">EM OPERAÇÃO</span>
+                        </div>
+                        <span class="projeto-categoria">FINTECH / SECURITY</span>
+                        <h3>PayCore Gateway Fintech</h3>
+                        <p class="projeto-descricao">
+                            Processador de pagamentos de alta vazão e inteligência anti-fraude.
+                        </p>
+                        <div class="projeto-stack">
+                            <span>Stack:</span> Go &bull; Redis &bull; Microservices
+                        </div>
+                    </article>
+
+                    <article class="card-projeto">
+                        <div class="projeto-topo">
+                            <span class="projeto-numero">03</span>
+                            <span class="status status-concluido">CONCLUÍDO</span>
+                        </div>
+                        <span class="projeto-categoria">SAÚDE / HIPAA</span>
+                        <h3>HealthTech Telemedicina</h3>
+                        <p class="projeto-descricao">
+                            Plataforma de consultas remotas com prontuário criptografado.
+                        </p>
+                        <div class="projeto-stack">
+                            <span>Stack:</span> React &bull; Python &bull; WebRTC
+                        </div>
+                    </article>
+
+                    <article class="card-projeto">
+                        <div class="projeto-topo">
+                            <span class="projeto-numero">04</span>
+                            <span class="status status-operacao">EM OPERAÇÃO</span>
+                        </div>
+                        <span class="projeto-categoria">LOGÍSTICA / IoT</span>
+                        <h3>LogiSmart IoT Tracking</h3>
+                        <p class="projeto-descricao">
+                            Telemetria de frota e rastreamento de cargas via sensores IoT.
+                        </p>
+                        <div class="projeto-stack">
+                            <span>Stack:</span> Python &bull; MQTT &bull; AWS IoT
+                        </div>
+                    </article>
+
+                    <article class="card-projeto">
+                        <div class="projeto-topo">
+                            <span class="projeto-numero">05</span>
+                        </div>
+                        <h3>EduLearn AI Platform</h3>
+                        <p class="projeto-descricao">
+                            Ambiente virtual de aprendizagem com trilhas adaptativas via IA.
+                        </p>
+                        <div class="projeto-stack">
+                            <span>Stack:</span> Next.js &bull; FastAPI &bull; Tailwind
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; {{ anoAtual }} Vértice Code - Todos os direitos reservados.</p>
+    </footer>
 </body>
 </html>

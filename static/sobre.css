@@ -1,16 +1,199 @@
+:root {
+    --azul-marinho: #0B132B;
+    --azul-cobalto: #2563EB;
+    --azul-celeste: #38BDF8;
+    --texto-principal: #F8FAFC;
+    --texto-secundario: #CBD5E1;
+    --card-fundo: rgba(15, 23, 42, 0.72);
+    --card-borda: rgba(56, 189, 248, 0.22);
+}
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
 
+body.body-sobre {
+    font-family: 'Inter', sans-serif;
+    color: var(--texto-principal);
+    background-color: var(--azul-marinho);
+    background-image:
+        linear-gradient(180deg, rgba(11, 19, 43, 0.82) 0%, rgba(11, 19, 43, 0.94) 100%),
+        url("/static/img/fundo-sobre.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Cabeçalho e Navegação */
+header {
+    width: 100%;
+    padding: 20px 32px;
+    background: rgba(11, 19, 43, 0.75);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(56, 189, 248, 0.14);
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 nav {
-    text-align: center;
+    max-width: 1120px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    flex-wrap: wrap;
 }
 
-img {
+nav a {
+    color: var(--texto-secundario);
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    letter-spacing: 0.4px;
+    transition: color 0.25s ease;
+    position: relative;
+}
+
+nav a:hover,
+nav a.ativo {
+    color: var(--azul-celeste);
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--azul-cobalto), var(--azul-celeste));
+    transition: width 0.25s ease;
+}
+
+nav a:hover::after,
+nav a.ativo::after {
+    width: 100%;
+}
+
+/* Conteúdo Principal */
+main.sobre-main {
+    flex: 1;
     display: flex;
-    max-width: 4%;
-    margin: 5px left;
+    align-items: center;
+    justify-content: center;
+    padding: 64px 24px 72px;
+}
+
+.sobre-container {
+    max-width: 900px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.cabecalho-pagina {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.nome-empresa {
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+    color: var(--azul-celeste);
+    padding: 8px 20px;
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    border-radius: 999px;
+    background: rgba(37, 99, 235, 0.12);
+    margin-bottom: 22px;
+}
+
+.cabecalho-pagina h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800;
+    line-height: 1.18;
+    letter-spacing: -0.5px;
+    background: linear-gradient(135deg, #FFFFFF 45%, var(--azul-celeste) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Blocos de Texto */
+.bloco-texto {
+    background: var(--card-fundo);
+    border: 1px solid var(--card-borda);
+    border-left: 3px solid var(--azul-cobalto);
+    border-radius: 14px;
+    padding: 38px 42px;
+    backdrop-filter: blur(8px);
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.bloco-texto:hover {
+    border-color: rgba(56, 189, 248, 0.45);
+    border-left-color: var(--azul-celeste);
+    box-shadow: 0 12px 32px rgba(37, 99, 235, 0.16);
+}
+
+.bloco-texto.destaque {
+    border-left-color: var(--azul-celeste);
+}
+
+.bloco-texto h2 {
+    font-size: clamp(1.35rem, 2.4vw, 1.7rem);
+    font-weight: 700;
+    color: var(--azul-celeste);
+    margin-bottom: 18px;
+    letter-spacing: -0.2px;
+}
+
+.bloco-texto p {
+    font-size: 1.04rem;
+    line-height: 1.8;
+    color: var(--texto-secundario);
+}
+
+.bloco-texto p + p {
+    margin-top: 18px;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 24px 16px;
+    font-size: 0.88rem;
+    color: var(--texto-secundario);
+    background: rgba(11, 19, 43, 0.85);
+    border-top: 1px solid rgba(56, 189, 248, 0.12);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    nav {
+        gap: 18px;
+    }
+
+    main.sobre-main {
+        padding: 44px 18px 52px;
+    }
+
+    .bloco-texto {
+        padding: 26px 22px;
+    }
+
+    .bloco-texto p {
+        font-size: 0.98rem;
+        line-height: 1.7;
+    }
 }

@@ -1,20 +1,126 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Funcionarios</title>
-    <link rel="stylesheet" href="../static/equipe.css">
+    <title>Equipe | Vértice Code</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/equipe.css">
 </head>
 <body class="body-equipe">
-    <nav>
-        <a href="/">Home</a>
-        <a href="/sobre">Sobre</a>
-        <a href="/servicos">Serviços</a>
-        <a href="/portfolio">Portfolio</a>
-        <a href="/equipe">Equipe</a>
-        <a href="/contato">Contato</a>
-    </nav>
-    <img src="../static/img/Logo.png" alt="logo">
+    <header>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/sobre">Sobre</a>
+            <a href="/servicos">Serviços</a>
+            <a href="/portfolio">Portfólio</a>
+            <a href="/equipe" class="ativo">Equipe</a>
+            <a href="/contato">Contato</a>
+        </nav>
+    </header>
+
+    <main class="equipe-main">
+        <div class="equipe-container">
+            <section class="cabecalho-pagina">
+                <span class="nome-empresa">VÉRTICE CODE</span>
+                <p class="sub-marca">SOFTWARE HOUSE &amp; SYSTEM ARCHITECTURE</p>
+                <h1>NOSSA EQUIPE DE ESPECIALISTAS</h1>
+                <p class="subtitulo">
+                    Profissionais de alta performance dedicados ao desenvolvimento de sistemas corporativos, arquitetura de software em nuvem, inteligência artificial e segurança de dados.
+                </p>
+            </section>
+
+            <section class="bloco-especialidades">
+                <h2>Nossas especialidades:</h2>
+                <div class="lista-especialidades">
+                    <span class="especialidade-tag">Arquitetura Cloud</span>
+                    <span class="especialidade-tag">AI &amp; Data Science</span>
+                    <span class="especialidade-tag">Full Stack Dev</span>
+                    <span class="especialidade-tag">DevOps &amp; Security</span>
+                    <span class="especialidade-tag">UI/UX Design</span>
+                </div>
+            </section>
+
+            <section class="secao-colaboradores">
+                <div class="cabecalho-secao">
+                    <h2>QUADRO DE COLABORADORES</h2>
+                    <p>Time técnico &amp; Liderança de engenharia</p>
+                </div>
+
+                <div class="grid-equipe">
+                    <article class="card-membro">
+                        <div class="membro-topo">
+                            <div class="avatar">CM</div>
+                            <span class="membro-area">DIREÇÃO / TECH LEAD</span>
+                        </div>
+                        <h3>Carlos Mendes</h3>
+                        <p class="membro-cargo">CEO &amp; Lead Software Architect</p>
+                        <div class="membro-status">
+                            <span class="status-indicador"></span>
+                            Disponível / Em Projeto
+                        </div>
+                    </article>
+
+                    <article class="card-membro">
+                        <div class="membro-topo">
+                            <div class="avatar">AS</div>
+                            <span class="membro-area">ENGENHARIA DE SOFTWARE</span>
+                        </div>
+                        <h3>Ana Souza</h3>
+                        <p class="membro-cargo">Desenvolvedora Senior Full Stack</p>
+                        <div class="membro-status">
+                            <span class="status-indicador"></span>
+                            Disponível / Em Projeto
+                        </div>
+                    </article>
+
+                    <article class="card-membro">
+                        <div class="membro-topo">
+                            <div class="avatar">LO</div>
+                            <span class="membro-area">DESIGN &amp; INTERFACE</span>
+                        </div>
+                        <h3>Lucas Oliveira</h3>
+                        <p class="membro-cargo">Líder de UI/UX &amp; Frontend</p>
+                        <div class="membro-status">
+                            <span class="status-indicador"></span>
+                            Disponível / Em Projeto
+                        </div>
+                    </article>
+
+                    <article class="card-membro">
+                        <div class="membro-topo">
+                            <div class="avatar">ML</div>
+                            <span class="membro-area">DATA &amp; IA</span>
+                        </div>
+                        <h3>Mariana Lima</h3>
+                        <p class="membro-cargo">Especialista em IA &amp; Eng. de Dados</p>
+                        <div class="membro-status">
+                            <span class="status-indicador"></span>
+                            Disponível / Em Projeto
+                        </div>
+                    </article>
+
+                    <article class="card-membro">
+                        <div class="membro-topo">
+                            <div class="avatar">FR</div>
+                            <span class="membro-area">INFRAESTRUTURA &amp; CLOUD</span>
+                        </div>
+                        <h3>Felipe Rocha</h3>
+                        <p class="membro-cargo">Engenheiro DevOps &amp; Cloud Security</p>
+                        <div class="membro-status">
+                            <span class="status-indicador"></span>
+                            Disponível / Em Projeto
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; {{ anoAtual }} Vértice Code - Todos os direitos reservados.</p>
+    </footer>
 </body>
 </html>
