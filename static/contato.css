@@ -7,6 +7,7 @@
 
 nav {
     text-align: center;
+    
 }
 
 img {
@@ -15,3 +16,6 @@ img {
     margin: 5px left
 }
 
+.body-contato {
+    background-image: url('../static/img/bg-contatos.png');
+}
