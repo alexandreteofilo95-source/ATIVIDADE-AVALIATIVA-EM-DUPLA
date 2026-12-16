@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav {
+    text-align: center;
+}
+
+img {
+    display: flex;
+    max-width: 4%;
+    margin: 5px left;
+}
+
+.hero {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+
+.body-index {
+    background-image: url('../static/img/Fundo\ certo\ index.jpeg');
+}
