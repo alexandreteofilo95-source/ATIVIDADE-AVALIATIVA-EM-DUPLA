@@ -9,21 +9,27 @@ def atualizador_data():
 
 @app.route('/')
 def home():
-    return render_template('home.html')
+    return render_template('index.html')
 
-@app.route('/')
-def ():
-    return render_template('.html')
+@app.route('/sobre')
+def sobre ():
+    return render_template('sobre.html')
 
-@app.route('/')
-def ():
-    return render_template('.html')
+@app.route('/servicos')
+def servicos ():
+    return render_template('servicos.html')
 
-@app.route('/')
-def ():
-    return render_template('.html')
+@app.route('/portfolio')
+def portfolio ():
+    return render_template('portfolio.html')
 
+@app.route('/equipe')
+def equipe ():
+    return render_template('equipe.html')
 
+@app.route('/contatos')
+def contatos ():
+    return render_template('contatos.html')
 
 if __name__ == '__main__':
     app.run(debug=True)
