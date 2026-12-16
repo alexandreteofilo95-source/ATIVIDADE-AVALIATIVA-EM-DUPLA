@@ -1,0 +1,21 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+nav {
+    text-align: center;
+    
+}
+
+img {
+    display: flex;
+    max-width: 4%;
+    margin: 5px left
+}
+
+.body-contato {
+    background-image: url('../static/img/bg-contatos.png');
+}
